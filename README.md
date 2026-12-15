@@ -1,6 +1,9 @@
+The Website is: https://manifestlab.steamtoolsapi.workers.dev/
+
+
 # Manifest Lab
 
-A SteamTools download finder hosted on Netlify. Enter a Steam App ID or game name, select a matching game, and download the real files supplied by the public [SteamTools API](https://steamtoolsapp.com/api/search).
+A SteamTools download finder hosted on Cloudfare. Enter a Steam App ID or game name, select a matching game, and download the real files supplied by the public [SteamTools API](https://steamtoolsapp.com/api/search).
 
 Search uses `GET /api/search?query=...`. Numeric App IDs proceed directly to `POST /api/generate` after a matching catalog result; name searches let the user choose the correct game. Generation sends `{ "appId": "400", "branch": "public" }`.
 
