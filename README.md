@@ -13,6 +13,5 @@ The backend fetches and verifies the Lua file at `https://raw.githubusercontent.
 
 Requests through the backend may share an upstream IP; retry after a short wait if rate limited.
 
-For local development, run `netlify dev --port 8889` and open `http://localhost:8889`. A static-only host such as GitHub Pages cannot run the API proxy.
-
+The API Proxy doesn't give answers to the Github Page, only the Cloudfare Page: https://manifestlab.steamtoolsapi.workers.dev/
 Run the API handler tests with `node --experimental-strip-types --test tests/*.test.mjs`.
